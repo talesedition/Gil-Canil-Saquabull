@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<base target="_blank">
 </head>
 <body>
     <!-- Header -->
@@ -16,7 +17,7 @@
         <div class="container">
             <nav class="nav">
                 <div class="logo">
-                    <span class="logo-icon">🐕</span>
+                    <img src="img/logo.png" alt="Canil Saquabul" class="logo-img">
                     <div class="logo-text">
                         <span class="logo-main">CANIL SAQUABUL</span>
                         <span class="logo-sub">Adestramento Profissional</span>
@@ -69,7 +70,7 @@
                     </div>
                 </div>
                 <div class="hero-cta">
-                    <a href="#contato" class="btn-primary">
+                    <a href="https://wa.me/5522997546985" class="btn-primary">
                         <i class="fab fa-whatsapp"></i>
                         Fale Comigo Agora
                     </a>
@@ -82,10 +83,7 @@
             </div>
             <div class="hero-image">
                 <div class="image-frame">
-                    <div class="image-placeholder vertical">
-                        <i class="fas fa-dog"></i>
-                        <span>Foto do Gil com cães</span>
-                    </div>
+                    <img src="img/imagem01.jpeg" alt="Gil Adestrador com cães" class="hero-img">
                     <div class="experience-badge">
                         <span class="exp-number">40</span>
                         <span class="exp-text">ANOS</span>
@@ -110,17 +108,11 @@
             </div>
             <div class="about-grid">
                 <div class="about-images">
-                    <div class="image-main vertical">
-                        <div class="image-placeholder vertical">
-                            <i class="fas fa-user-tie"></i>
-                            <span>Foto Gil Adestrador</span>
-                        </div>
+                    <div class="image-main">
+                        <img src="img/imagem01.jpeg" alt="Gil Adestrador" class="about-img-main">
                     </div>
-                    <div class="image-secondary vertical">
-                        <div class="image-placeholder vertical">
-                            <i class="fas fa-dog"></i>
-                            <span>Gil trabalhando</span>
-                        </div>
+                    <div class="image-secondary">
+                        <img src="img/imagem03.jpeg" alt="Gil trabalhando com cães" class="about-img-secondary">
                     </div>
                 </div>
                 <div class="about-content">
@@ -255,9 +247,33 @@
                     <div class="carousel-track" id="carouselTrack">
                         <div class="carousel-slide">
                             <div class="video-card">
-                                <div class="video-placeholder">
-                                    <i class="fas fa-play-circle"></i>
-                                    <span>Vídeo mostrando o serviço 01</span>
+                                <div class="video-wrapper">
+                                    <video class="service-video" poster="img/imagem01.jpg">
+                                        <source src="img/Vídeo-mostrando-o-serviço-01.mp4" type="video/mp4">
+                                        Seu navegador não suporta o elemento de vídeo.
+                                    </video>
+                                    <div class="video-controls">
+                                        <button class="control-btn play-pause" title="Play/Pause">
+                                            <i class="fas fa-play"></i>
+                                        </button>
+                                        <button class="control-btn mute-unmute" title="Ativar/Desativar Som">
+                                            <i class="fas fa-volume-mute"></i>
+                                        </button>
+                                        <div class="volume-container">
+                                            <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="0.5">
+                                        </div>
+                                        <button class="control-btn restart" title="Reiniciar">
+                                            <i class="fas fa-redo"></i>
+                                        </button>
+                                        <button class="control-btn fullscreen" title="Tela Cheia">
+                                            <i class="fas fa-expand"></i>
+                                        </button>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <div class="play-icon">
+                                            <i class="fas fa-play-circle"></i>
+                                        </div>
+                                    </div>
                                 </div>
                                 <div class="video-info">
                                     <h4>Treinamento de Obediência</h4>
@@ -267,33 +283,105 @@
                         </div>
                         <div class="carousel-slide">
                             <div class="video-card">
-                                <div class="video-placeholder">
-                                    <i class="fas fa-play-circle"></i>
-                                    <span>Vídeo mostrando o serviço 02</span>
+                                <div class="video-wrapper">
+                                    <video class="service-video" poster="img/imagem02.jpg">
+                                        <source src="img/Vídeo-mostrando-o-serviço-02.mp4" type="video/mp4">
+                                        Seu navegador não suporta o elemento de vídeo.
+                                    </video>
+                                    <div class="video-controls">
+                                        <button class="control-btn play-pause" title="Play/Pause">
+                                            <i class="fas fa-play"></i>
+                                        </button>
+                                        <button class="control-btn mute-unmute" title="Ativar/Desativar Som">
+                                            <i class="fas fa-volume-mute"></i>
+                                        </button>
+                                        <div class="volume-container">
+                                            <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="0.5">
+                                        </div>
+                                        <button class="control-btn restart" title="Reiniciar">
+                                            <i class="fas fa-redo"></i>
+                                        </button>
+                                        <button class="control-btn fullscreen" title="Tela Cheia">
+                                            <i class="fas fa-expand"></i>
+                                        </button>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <div class="play-icon">
+                                            <i class="fas fa-play-circle"></i>
+                                        </div>
+                                    </div>
                                 </div>
                                 <div class="video-info">
-                                    <h4>Treinamento de Guarda</h4>
-                                    <p>Proteção e vigilância</p>
+                                    <h4>Treinamento de comportamento</h4>
+                                    <p>Veja a mudança que tivemos</p>
                                 </div>
                             </div>
                         </div>
                         <div class="carousel-slide">
                             <div class="video-card">
-                                <div class="video-placeholder">
-                                    <i class="fas fa-play-circle"></i>
-                                    <span>Vídeo mostrando o serviço 03</span>
+                                <div class="video-wrapper">
+                                    <video class="service-video" poster="img/imagem03.jpg">
+                                        <source src="img/Vídeo-mostrando-o-serviço-03.mp4" type="video/mp4">
+                                        Seu navegador não suporta o elemento de vídeo.
+                                    </video>
+                                    <div class="video-controls">
+                                        <button class="control-btn play-pause" title="Play/Pause">
+                                            <i class="fas fa-play"></i>
+                                        </button>
+                                        <button class="control-btn mute-unmute" title="Ativar/Desativar Som">
+                                            <i class="fas fa-volume-mute"></i>
+                                        </button>
+                                        <div class="volume-container">
+                                            <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="0.5">
+                                        </div>
+                                        <button class="control-btn restart" title="Reiniciar">
+                                            <i class="fas fa-redo"></i>
+                                        </button>
+                                        <button class="control-btn fullscreen" title="Tela Cheia">
+                                            <i class="fas fa-expand"></i>
+                                        </button>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <div class="play-icon">
+                                            <i class="fas fa-play-circle"></i>
+                                        </div>
+                                    </div>
                                 </div>
                                 <div class="video-info">
-                                    <h4>Trabalho de Rastreio</h4>
-                                    <p>Desenvolvimento do olfato</p>
+                                    <h4>Cachorro acopanhando sem guia</h4>
+                                    <p>Cão andando solto na rua</p>
                                 </div>
                             </div>
                         </div>
                         <div class="carousel-slide">
                             <div class="video-card">
-                                <div class="video-placeholder">
-                                    <i class="fas fa-play-circle"></i>
-                                    <span>Vídeo mostrando o serviço 04</span>
+                                <div class="video-wrapper">
+                                    <video class="service-video" poster="img/imagem04.jpg">
+                                        <source src="img/Vídeo-mostrando-o-serviço-04.mp4" type="video/mp4">
+                                        Seu navegador não suporta o elemento de vídeo.
+                                    </video>
+                                    <div class="video-controls">
+                                        <button class="control-btn play-pause" title="Play/Pause">
+                                            <i class="fas fa-play"></i>
+                                        </button>
+                                        <button class="control-btn mute-unmute" title="Ativar/Desativar Som">
+                                            <i class="fas fa-volume-mute"></i>
+                                        </button>
+                                        <div class="volume-container">
+                                            <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="0.5">
+                                        </div>
+                                        <button class="control-btn restart" title="Reiniciar">
+                                            <i class="fas fa-redo"></i>
+                                        </button>
+                                        <button class="control-btn fullscreen" title="Tela Cheia">
+                                            <i class="fas fa-expand"></i>
+                                        </button>
+                                    </div>
+                                    <div class="video-overlay">
+                                        <div class="play-icon">
+                                            <i class="fas fa-play-circle"></i>
+                                        </div>
+                                    </div>
                                 </div>
                                 <div class="video-info">
                                     <h4>Resultados Finais</h4>
@@ -325,10 +413,33 @@
             </div>
             <div class="testimonial-video">
                 <div class="video-container">
-                    <div class="video-main-placeholder">
-                        <i class="fas fa-play-circle"></i>
-                        <span>depoimento</span>
-                        <p class="video-caption">Assista ao depoimento de quem já transformou seu cão</p>
+                    <div class="video-wrapper testimonial-wrapper">
+                        <video class="testimonial-video-player" poster="img/imagem04.jpg">
+                            <source src="img/depoimento.mp4" type="video/mp4">
+                            Seu navegador não suporta o elemento de vídeo.
+                        </video>
+                        <div class="video-controls testimonial-controls">
+                            <button class="control-btn play-pause" title="Play/Pause">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <button class="control-btn mute-unmute" title="Ativar/Desativar Som">
+                                <i class="fas fa-volume-mute"></i>
+                            </button>
+                            <div class="volume-container">
+                                <input type="range" class="volume-slider" min="0" max="1" step="0.1" value="0.5">
+                            </div>
+                            <button class="control-btn restart" title="Reiniciar">
+                                <i class="fas fa-redo"></i>
+                            </button>
+                            <button class="control-btn fullscreen" title="Tela Cheia">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                        <div class="video-overlay testimonial-overlay">
+                            <div class="play-icon">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <div class="testimonial-content">
@@ -342,7 +453,7 @@
                     </blockquote>
                     <div class="testimonial-author">
                         <div class="author-avatar">
-                            <i class="fas fa-user"></i>
+                            <img src="img/imagem04.jpg" alt="Cliente" class="author-img">
                         </div>
                         <div class="author-info">
                             <span class="author-name">Cliente Satisfeito</span>
@@ -354,56 +465,46 @@
         </div>
     </section>
 
-    <!-- Pricing Section -->
-    <section class="pricing">
+    <!-- Quote Section (Substituindo a seção de preços) -->
+    <section class="quote-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Investimento</span>
-                <h2 class="section-title">Valor do <span class="highlight">Serviço</span></h2>
+                <span class="section-tag">Orçamento</span>
+                <h2 class="section-title">Faça seu <span class="highlight">Orçamento</span></h2>
             </div>
-            <div class="pricing-card">
-                <div class="pricing-badge">PROMOÇÃO ESPECIAL</div>
-                <div class="pricing-content">
-                    <div class="pricing-original">
-                        <span class="original-label">Valor normal</span>
-                        <span class="original-price">R$ 2.000,00</span>
-                    </div>
-                    <div class="pricing-current">
-                        <span class="current-label">Por apenas</span>
-                        <div class="price-wrapper">
-                            <span class="currency">R$</span>
-                            <span class="price">1.600</span>
-                            <span class="period">/mês</span>
-                        </div>
-                    </div>
-                    <div class="pricing-savings">
-                        <i class="fas fa-piggy-bank"></i>
-                        <span>Você economiza <strong>R$ 400,00</strong></span>
-                    </div>
-                    <div class="pricing-features">
-                        <div class="pricing-feature">
-                            <i class="fas fa-check"></i>
-                            <span>Pagamento pode ser dividido por semana de trabalho</span>
-                        </div>
-                        <div class="pricing-feature">
-                            <i class="fas fa-check"></i>
-                            <span>Atendimento domiciliar incluso</span>
-                        </div>
-                        <div class="pricing-feature">
-                            <i class="fas fa-check"></i>
-                            <span>Material de apoio ao tutor</span>
-                        </div>
-                        <div class="pricing-feature">
-                            <i class="fas fa-check"></i>
-                            <span>Suporte durante todo o processo</span>
-                        </div>
-                    </div>
-                    <a href="https://wa.me/5599999999999" class="btn-pricing" target="_blank">
-                        <i class="fab fa-whatsapp"></i>
-                        Quero Essa Oferta
-                    </a>
+            <div class="quote-card">
+                <div class="quote-icon-large">
+                    <i class="fas fa-calculator"></i>
                 </div>
-                <div class="pricing-guarantee">
+                <h3>Valor Sob Consulta</h3>
+                <p>
+                    Cada cão é único e merece uma avaliação personalizada. 
+                    Entre em contato para discutirmos as necessidades específicas do seu pet 
+                    e apresentarmos a melhor proposta para o adestramento.
+                </p>
+                <div class="quote-benefits">
+                    <div class="quote-benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Avaliação gratuita do comportamento</span>
+                    </div>
+                    <div class="quote-benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Plano de treinamento personalizado</span>
+                    </div>
+                    <div class="quote-benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Opções de pagamento flexíveis</span>
+                    </div>
+                    <div class="quote-benefit">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Atendimento domiciliar incluso</span>
+                    </div>
+                </div>
+                <a href="https://wa.me/5522997546985" class="btn-quote" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    Solicitar Orçamento Agora
+                </a>
+                <div class="quote-guarantee">
                     <i class="fas fa-shield-alt"></i>
                     <span>Garantia de satisfação ou seu dinheiro de volta</span>
                 </div>
@@ -421,11 +522,11 @@
                     Entre em contato agora e agende uma avaliação.
                 </p>
                 <div class="cta-buttons">
-                    <a href="https://wa.me/5599999999999" class="btn-cta-primary" target="_blank">
+                    <a href="https://wa.me/5522997546985" class="btn-cta-primary" target="_blank">
                         <i class="fab fa-whatsapp"></i>
                         Chamar no WhatsApp
                     </a>
-                    <a href="tel:+5599999999999" class="btn-cta-secondary">
+                    <a href="tel:+5522997546985" class="btn-cta-secondary">
                         <i class="fas fa-phone"></i>
                         Ligar Agora
                     </a>
@@ -450,7 +551,7 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <div class="footer-logo">
-                        <span class="logo-icon">🐕</span>
+                        <img src="img/logo.png" alt="Canil Saquabul" class="footer-logo-img">
                         <span class="logo-main">CANIL SAQUABUL</span>
                     </div>
                     <p>Referência em adestramento canino no Rio de Janeiro há mais de 40 anos.</p>
@@ -458,7 +559,7 @@
                         <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://wa.me/5522997546985" class="social-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
                     </div>
                 </div>
                 <div class="footer-links">
@@ -475,7 +576,7 @@
                     <ul>
                         <li>
                             <i class="fas fa-phone"></i>
-                            <a href="tel:+5599999999999">(21) 99999-9999</a>
+                            <a href="tel:+5522997546985">(22) 99754-6985</a>
                         </li>
                         <li>
                             <i class="fas fa-envelope"></i>
@@ -503,7 +604,7 @@
     </footer>
 
     <!-- WhatsApp Float Button -->
-    <a href="https://wa.me/5599999999999" class="whatsapp-float" target="_blank">
+    <a href="https://wa.me/5522997546985" class="whatsapp-float" target="_blank">
         <i class="fab fa-whatsapp"></i>
         <span class="whatsapp-tooltip">Fale comigo!</span>
     </a>
